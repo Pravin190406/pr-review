@@ -1,0 +1,32 @@
+
+language: en-US
+
+reviews:
+  profile: assertive
+  request_changes_workflow: true
+  high_level_summary: true
+  poem: false
+
+  path_instructions:
+    - path: "frontend/**"
+      instructions: |
+        Review React components, hooks, state management,
+        API integration, validation, accessibility and performance.
+
+    - path: "backend-node/**"
+      instructions: |
+        Review Express APIs, authentication, authorization,
+        input validation, error handling, SQL injection,
+        SQLite operations and transaction safety.
+
+    - path: "backend/**"
+      instructions: |
+        Review legacy Python backend for security,
+        correctness, maintainability and error handling.
+
+    - path: "tests/**"
+      instructions: |
+        Review test coverage, edge cases and reliability.
+
+chat:
+  auto_reply: true
