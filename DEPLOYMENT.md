@@ -89,3 +89,5 @@ node scripts/migrate-documents-to-r2.js
 - **Cloudflare R2 Free Tier:** 10 GB storage, 1M Class A ops/mo, 10M Class B ops/mo, zero egress fees.
 - **Vercel Hobby Plan:** Free for personal/POC non-commercial use with automatic Git previews and production deploys on `main`.
 - **Emphas API (`dev.emphas.ai`):** Dev sandbox extraction latency varies (observed `23s`–`30s`, occasionally >`90s` timeout).
+
+## PR Agent checks
