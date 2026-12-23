@@ -1,0 +1,26 @@
+# Replace <PUBLIC_DOMAIN> with your free hostname, e.g. <VM_PUBLIC_IP>.sslip.io or your DuckDNS domain.
+# Caddy automatically provisions and renews free Let's Encrypt HTTPS certificates.
+
+<PUBLIC_DOMAIN> {
+    encode gzip zstd
+
+    # Security headers
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "SAMEORIGIN"
+        Referrer-Policy "same-origin"
+        -Server
+    }
+
+    # Allow Letter of Guarantee uploads up to 25 MB (+ multipart overhead)
+    request_body {
+        max_size 28MB
+    }
+
+    # Reverse proxy BOTH frontend & /api/* to single Express process (same origin!)
+    reverse_proxy 127.0.0.1:8080 {
+        header_up X-Forwarded-Proto {scheme}
+        header_up X-Real-IP {remote_host}
+    }
+}

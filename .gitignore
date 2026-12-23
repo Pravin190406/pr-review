@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# Builds / dist
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.secret_key
+data/.secret_key
+
+# SQLite databases & backups (NEVER commit data!)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+deployment-backups/
+
+# Uploaded confidential documents (NEVER commit!)
+storage/documents/*
+!storage/documents/.gitkeep
+
+# Logs & temp
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,21 @@
+{
+  "name": "delisle-walwyn-port-ocr-backend",
+  "version": "1.0.0",
+  "description": "Delisle Walwyn Port OCR & Letter of Guarantee Management System — Node.js + Express backend",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/backend.test.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1195.0",
+    "@aws-sdk/s3-request-presigner": "^3.1195.0",
+    "@libsql/client": "^0.18.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "express": "^5.1.0",
+    "multer": "^2.5.0"
+  }
+}

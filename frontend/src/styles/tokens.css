@@ -1,0 +1,110 @@
+/* Delisle Walwyn – Port OCR Official Brand Design Tokens */
+:root {
+  /* Official Delisle Walwyn Brand Palette */
+  --brand-green:      #087443;
+  --brand-green-deep: #075C37;
+  --brand-green-dark: #064429;
+  --brand-green-ink:  #05331E;
+  --brand-yellow:     #F5CE24;
+  --brand-yellow-ink: #26352D;
+
+  /* Mapped structural variables for unified brand identity */
+  --navy-950: #05331E;
+  --navy-900: #075C37;
+  --navy-800: #075C37;
+  --navy-700: #087443;
+  --navy-600: #087443;
+  --navy-100: #E3ECE6;
+  --navy-50:  #F3F6F3;
+
+  /* Neutrals (Official light brand-tinted background & crisp white) */
+  --surface-white: #FFFFFF;
+  --surface-page:  #F4F6F3;
+  --surface-muted: #EBF0EC;
+  --surface-hover: #F2F6F2;
+
+  --border-subtle: #E4EAE5;
+  --border-default: #CBD5CD;
+  --border-strong: #94A698;
+
+  /* Floating sidebar width tokens */
+  --sidebar-width: 248px;
+  --sidebar-collapsed-width: 72px;
+
+  --text-primary:   #26352D;
+  --text-secondary: #43544B;
+  --text-muted:     #718078;
+  --text-inverse:   #FFFFFF;
+
+  /* Semantic Status Colors */
+  --green-700: #075C37;
+  --green-600: #087443;
+  --green-50:  #EEF3EF;
+  --green-200: #BFD1C5;
+
+  --amber-700: #7A5F00;
+  --amber-600: #D4AC0D;
+  --amber-50:  #FDF8DF;
+  --amber-200: #F5CE24;
+
+  --blue-700:  #075C37;
+  --blue-600:  #087443;
+  --blue-50:   #EEF3EF;
+  --blue-200:  #C6D6CC;
+
+  --red-700:   #B91C1C;
+  --red-600:   #DC2626;
+  --red-50:    #FEF2F2;
+  --red-200:   #FECACA;
+
+  --slate-700: #43544B;
+  --slate-100: #EDF1EE;
+
+  /* Typography */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radii — clean enterprise edges */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Shadows — minimal */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 10px 25px rgba(15, 23, 42, 0.14);
+
+  /* Layout */
+  --topbar-height: 60px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--surface-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--brand-green);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: var(--brand-green-deep);
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: 13.5px;
+}

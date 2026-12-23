@@ -1,0 +1,41 @@
+services:
+  - type: web
+    name: delisle-port-immigration-api
+    runtime: node
+    plan: free
+    region: oregon
+    rootDir: backend-node
+    branch: main
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "10000"
+      - key: PORT_OCR_HOST
+        value: "0.0.0.0"
+      - key: EMPHAS_API_BASE_URL
+        value: https://dev.emphas.ai/document_extraction
+      - key: EMPHAS_LAYOUT_ID
+        value: letter_of_guarantee
+      - key: EMPHAS_TIMEOUT_SECONDS
+        value: "90"
+      - key: APP_SECRET_KEY
+        generateValue: true
+      - key: FRONTEND_URL
+        sync: false
+      - key: TURSO_DATABASE_URL
+        sync: false
+      - key: TURSO_AUTH_TOKEN
+        sync: false
+      - key: R2_ACCOUNT_ID
+        sync: false
+      - key: R2_ACCESS_KEY_ID
+        sync: false
+      - key: R2_SECRET_ACCESS_KEY
+        sync: false
+      - key: R2_BUCKET_NAME
+        value: delisle-port-documents
