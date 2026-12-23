@@ -44,3 +44,7 @@ Tokens are acquired via `POST /assign_token_session`, cached server-side for 30 
 cd backend-node
 npm test
 ```
+## AI Code Review Testing
+
+This section is added to test automated
+Pull Request reviews using CodeRabbit.
