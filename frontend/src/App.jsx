@@ -187,3 +187,4 @@ export default function App() {
     </AppShell>
   );
 }
+const testLintError = "intentional error";
